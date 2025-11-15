@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of Copy of Community Connect",
+  "description": "A community wellness and event planning app designed to foster neighborhood connections. Features include organizing grocery runs, bartering goods, spontaneous hangouts, activity matchmaking, and a community distress button for safety.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
